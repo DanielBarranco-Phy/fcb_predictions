@@ -11,3 +11,4 @@ predicted_on,match_date,rival,comp,venue,p_win,p_draw,p_loss,adj_win,adj_draw,ad
 2026-11-07,2026-11-08,Ath Madrid,liga,away,0.4458,0.3007,0.2535,0.4458,0.3007,0.2535,
 2026-11-21,2026-11-22,Villarreal,liga,home,0.79,0.1514,0.0587,0.79,0.1514,0.0587,
 2026-11-24,2026-11-25,Sabah,champions,away,0.8214,0.1272,0.0513,0.8214,0.1272,0.0513,
+2026-11-27,2026-11-29,La Coruna,liga,away,0.7006,0.2204,0.0789,0.7006,0.2204,0.0789,
