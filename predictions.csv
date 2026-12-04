@@ -12,3 +12,5 @@ predicted_on,match_date,rival,comp,venue,p_win,p_draw,p_loss,adj_win,adj_draw,ad
 2026-11-21,2026-11-22,Villarreal,liga,home,0.79,0.1514,0.0587,0.79,0.1514,0.0587,
 2026-11-24,2026-11-25,Sabah,champions,away,0.8214,0.1272,0.0513,0.8214,0.1272,0.0513,
 2026-11-27,2026-11-29,La Coruna,liga,away,0.7006,0.2204,0.0789,0.7006,0.2204,0.0789,
+2026-12-01,2026-12-02,Ath Madrid,liga,home,0.6711,0.207,0.122,0.6291,0.2212,0.1497,Fermin (starter); De Jong (starter)
+2026-12-04,2026-12-05,Celta,liga,home,0.8515,0.1159,0.0326,0.8175,0.1355,0.047,Lamine (star); De Jong (starter)

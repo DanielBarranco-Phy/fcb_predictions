@@ -125,12 +125,12 @@ def match_date(rival, comp, text):
 # ╔══════════════════════════════════════════════════════════════════════╗
 # ║  CHANGE ONLY THESE 4 LINES, THEN RUN THE FILE                        ║
 # ╚══════════════════════════════════════════════════════════════════════╝
-OPPONENT = "La Coruna"       # team name (if you misspell it, you get suggestions)
+OPPONENT = "Celta"            # team name (if you misspell it, you get suggestions)
 COMPETITION = "liga"      # liga | champions | copa | supercopa
-VENUE = "away"            # home | away | neutral
-DATE = "29/11/2026"       # DD/MM/YYYY. Empty = date from the Champions League calendar, or today
+VENUE = "home"            # home | away | neutral
+DATE = "05/12/2026"       # DD/MM/YYYY. Empty = date from the Champions League calendar, or today
 # Missing players, optional. Type: star | starter | rotation. Leave {} if nobody is missing.
-ABSENT_BARCA = {}
+ABSENT_BARCA = {"Lamine": "star", "De Jong": "starter"}
 ABSENT_OPPONENT = {}
 
 if __name__ == "__main__":
