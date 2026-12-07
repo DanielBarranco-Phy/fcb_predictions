@@ -14,3 +14,4 @@ predicted_on,match_date,rival,comp,venue,p_win,p_draw,p_loss,adj_win,adj_draw,ad
 2026-11-27,2026-11-29,La Coruna,liga,away,0.7006,0.2204,0.0789,0.7006,0.2204,0.0789,
 2026-12-01,2026-12-02,Ath Madrid,liga,home,0.6711,0.207,0.122,0.6291,0.2212,0.1497,Fermin (starter); De Jong (starter)
 2026-12-04,2026-12-05,Celta,liga,home,0.8515,0.1159,0.0326,0.8175,0.1355,0.047,Lamine (star); De Jong (starter)
+2026-12-07,2026-12-08,Man City,champions,home,0.6732,0.1375,0.1893,0.5441,0.1544,0.3015,Lamine (star); Pedri (star); De Jong (starter)
