@@ -23,6 +23,9 @@ LOG = Path(__file__).parent / "predictions.csv"
 # a star costs about two thirds of home advantage.
 ABSENCE_PENALTY = {"star": 40, "starter": 20, "rotation": 10}
 
+# Copa rivals below Segunda: no league data for them, so they get the lower-division starting Elo.
+LOWER_DIVISION = {"Zaragoza"}
+
 
 def probabilities(model, state, home, away, comp, when):
     """[P(away win), P(draw), P(home win)] for one home/away ordering."""
@@ -41,6 +44,11 @@ def penalty(absent):
 def predict(rival, comp, venue, when, absent_barca=None, absent_rival=None):
     absent_barca, absent_rival = absent_barca or {}, absent_rival or {}
     model, df, state = mdl.train()
+    if rival not in state["ratings"] and comp == "copa" and rival in LOWER_DIVISION:
+        # A Copa rival from a division we don't download (e.g. Primera RFEF): it starts at the same
+        # Elo as every lower-division cup team, with no recent form (the model assumes an average team).
+        state["ratings"][rival] = state["bases"]["LOWER"]
+        state["history"][rival] = []
     if rival not in state["ratings"]:
         close = difflib.get_close_matches(rival, state["ratings"], n=5, cutoff=0.4)
         sys.exit(f"I don't know '{rival}'. Did you mean: {', '.join(close) or 'nothing similar found'}?")
@@ -125,10 +133,10 @@ def match_date(rival, comp, text):
 # ╔══════════════════════════════════════════════════════════════════════╗
 # ║  CHANGE ONLY THESE 4 LINES, THEN RUN THE FILE                        ║
 # ╚══════════════════════════════════════════════════════════════════════╝
-OPPONENT = "Malaga"         # team name (if you misspell it, you get suggestions)
-COMPETITION = "liga"      # liga | champions | copa | supercopa
+OPPONENT = "Zaragoza"         # team name (if you misspell it, you get suggestions)
+COMPETITION = "copa"      # liga | champions | copa | supercopa
 VENUE = "away"            # home | away | neutral
-DATE = "12/12/2026"       # DD/MM/YYYY. Empty = date from the Champions League calendar, or today
+DATE = "15/12/2026"       # DD/MM/YYYY. Empty = date from the Champions League calendar, or today
 # Missing players, optional. Type: star | starter | rotation. Leave {} if nobody is missing.
 ABSENT_BARCA = {"Lamine": "star", "Pedri": "star", "De Jong": "starter"}
 ABSENT_OPPONENT = {}

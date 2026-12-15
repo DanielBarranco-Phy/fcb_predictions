@@ -13,3 +13,4 @@ match,opponent,comp,prediction,with_absences,score,actual,status,status_abs
 02/12/2026,Ath Madrid,liga,Win (67%),Win (63%),Barcelona 2-1 Ath Madrid,Win,HIT,HIT
 05/12/2026,Celta,liga,Win (85%),Win (82%),Barcelona 4-1 Celta,Win,HIT,HIT
 08/12/2026,Man City,champions,Win (67%),Win (54%),Barcelona 2-1 Man City,Win,HIT,HIT
+12/12/2026,Malaga,liga,Win (79%),Win (72%),Malaga 0-6 Barcelona,Win,HIT,HIT
