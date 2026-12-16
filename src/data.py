@@ -32,6 +32,7 @@ ALIASES = {
     "Atlético Madrid": "Ath Madrid", "Alavés": "Alaves", "Celta Vigo": "Celta", "Deportivo": "La Coruna",
     "Espanyol": "Espanol", "Málaga": "Malaga", "Racing Santander": "Santander", "Rayo Vallecano": "Vallecano",
     "Real Oviedo": "Oviedo", "Leganés": "Leganes", "Cádiz": "Cadiz", "Almería": "Almeria", "Real Valladolid": "Valladolid",
+    "Real Zaragoza": "Zaragoza",
 }
 ESPN_BARCA = 83
 CUPS = {"copa": "esp.copa_del_rey", "supercopa": "esp.super_cup"}
